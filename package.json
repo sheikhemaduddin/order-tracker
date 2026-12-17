@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && sleep 2100",
     "start": "next start"
   },
   "dependencies": {
