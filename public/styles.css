@@ -521,6 +521,10 @@ body {
   z-index: 60;
 }
 
+.hidden {
+  display: none !important;
+}
+
 @media (max-width: 760px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);

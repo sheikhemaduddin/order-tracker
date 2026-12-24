@@ -1,16 +1,15 @@
 {
   "name": "order-tracker",
   "version": "1.0.0",
-  "description": "Minimalistic modern Order Tracking CRUD app built on Next.js with persistent JSON storage",
-  "private": true,
+  "description": "Minimalistic modern Order Tracking CRUD app built on Express with persistent JSON storage",
+  "main": "server.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && sleep 2100",
-    "start": "next start"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "sleep 2100"
   },
   "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest"
-  }
+    "express": "^5.1.0"
+  },
+  "private": true
 }
